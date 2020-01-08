@@ -1,4 +1,4 @@
-* [API TOP](https://qiita.com/api/v2/docs)
+* [API トップ](https://qiita.com/api/v2/docs)
 
 ### 使用API
 * [GET /api/v2/authenticated_user/items](https://qiita.com/api/v2/docs#get-apiv2authenticated_useritems):
